@@ -1,8 +1,7 @@
 streamlit 
 pandas
-numpy
 plotly
 openpyxl
 reportlab
 streamlit-authenticator
-extra streamlit components
+tzdata
